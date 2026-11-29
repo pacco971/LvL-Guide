@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.9.46-beta] – 2026-11-29
+
+- Updated the bundled ForeverDB data workflow for the latest client builds, including the extended item, spell, vendor, and dungeon-detail snapshot.
+- Added the November 25 server-hotfix metadata for temporary Rogue poison binding, level-48 quest gold, and Alterac Valley objective rewards.
+- Kept the dungeon XP, trivial-party XP, and five-entries-per-hour rules visible in the same static hotfix snapshot.
+- Bumped the addon package to `0.9.46-beta` and kept the refresh cache invalidation tied to the imported build and extraction timestamp.
+
 ## [0.9.45-beta] – 2026-11-22
 
 - Updated the Forever hotfix snapshot with the 1.5x dungeon-mob XP rule, the zero-XP trivial-party rule, and the five-entries-per-hour dungeon reset limit.

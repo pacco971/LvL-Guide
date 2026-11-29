@@ -68,6 +68,24 @@ KNOWN_SERVER_HOTFIXES = {
         "source": "https://news.blizzard.com/en-gb/article/24315281/wow-forever-hotfixes-november-20-2026",
         "scope": "per dungeon instance",
     },
+    "roguePoisonsBindOnPickup": {
+        "bindOnPickup": True,
+        "effectiveDate": "2026-11-25",
+        "source": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-november-25-2026",
+        "scope": "all Rogue Poisons and Blinding Powder are temporarily bind-on-pickup",
+    },
+    "highLevelQuestGold": {
+        "minLevel": 48,
+        "effectiveDate": "2026-11-10",
+        "source": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-november-25-2026",
+        "scope": "most quests at level 48 and higher additionally reward gold",
+    },
+    "alteracValleyObjectiveBonus": {
+        "longMatchMinutes": 20,
+        "effectiveDate": "2026-11-25",
+        "source": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-november-25-2026",
+        "scope": "Alterac Valley objective reputation and long-match bonus changes",
+    },
 }
 
 
